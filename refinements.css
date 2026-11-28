@@ -55,3 +55,7 @@ footer .copy, footer .social a { font-size: .8rem; color: var(--ink-mid); }
 .moment-date { font-size: .82rem; color: var(--ink-mid); }
 .podcast-title { font-size: 1.2rem; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+.hero-social { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
+.hero-social a { color: var(--blue); font-size: .85rem; text-decoration: underline; text-decoration-color: #a6c0bb; text-underline-offset: .2em; }
+.hero-social a:hover { color: var(--ink); text-decoration-color: currentColor; }
