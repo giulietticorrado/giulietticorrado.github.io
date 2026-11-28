@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corrado Giulietti</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 36px;
+      padding: 48px 0 40px;
+      border-bottom: 0.5px solid var(--rule);
+    }
+    .hero-photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 0.5px solid var(--rule);
+      flex-shrink: 0;
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+    .hero-text h1 {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 5px;
+      line-height: 1.2;
+    }
+    .hero-role {
+      font-size: 13px;
+      color: var(--ink-mid);
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+    .hero-bio {
+      font-size: 14px;
+      color: var(--ink);
+      line-height: 1.75;
+      margin-bottom: 20px;
+      max-width: 520px;
+    }
+    .hero-links { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      padding-top: 40px;
+    }
+
+    .affil-item {
+      padding: 8px 0;
+      border-bottom: 0.5px solid var(--rule);
+      font-size: 13px;
+      color: var(--ink-mid);
+      line-height: 1.5;
+    }
+    .affil-item:last-child { border-bottom: none; }
+    .affil-role { font-size: 11px; color: var(--ink-soft); display: block; margin-top: 1px; }
+
+    .news-item { padding: 10px 0; border-bottom: 0.5px solid var(--rule); }
+    .news-item:last-child { border-bottom: none; }
+    .news-title {
+      font-family: var(--serif);
+      font-size: 15px;
+      color: var(--blue);
+      line-height: 1.5;
+      margin-bottom: 3px;
+      display: block;
+      transition: color 0.15s;
+    }
+    .news-title:hover { color: #0e3260; }
+    .news-meta { font-size: 11px; color: var(--ink-soft); }
+
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; gap: 20px; padding: 32px 0 28px; }
+      .content { grid-template-columns: 1fr; gap: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-name">Corrado Giulietti</span>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="research.html">Research</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="media.html">Media</a>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="hero">
+    <div class="hero-photo">
+      <img src="photo.jpg" alt="Corrado Giulietti">
+    </div>
+    <div class="hero-text">
+      <h1>Corrado Giulietti</h1>
+      <p class="hero-role">
+        Professor of Economics &nbsp;·&nbsp; Head of School, Economic Social and Political Sciences<br>
+        University of Southampton
+      </p>
+      <p class="hero-bio">
+        I work on labour and development economics, with a focus on migration, social networks, and the long-run consequences of mobility on migrants and receiving societies.
+      </p>
+      <div class="hero-links">
+        <a class="pill accent" href="cv.pdf" target="_blank">CV</a>
+        <a class="pill" href="https://scholar.google.com/citations?user=LiDHhUwAAAAJ" target="_blank">Google Scholar</a>
+        <a class="pill" href="https://ideas.repec.org/e/pgi26.html" target="_blank">Ideas-RePec</a>
+        <a class="pill" href="https://www.researchgate.net/profile/Corrado-Giulietti" target="_blank">ResearchGate</a>
+        <a class="pill" href="mailto:c.giulietti@soton.ac.uk">c.giulietti@soton.ac.uk</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div>
+      <div class="section-label">Affiliations</div>
+      <div class="affil-item">
+        Centre for Population Change
+        <span class="affil-role">Associate</span>
+      </div>
+      <div class="affil-item">
+        Global Labor Organization
+        <span class="affil-role">Research Director</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-label">Recent highlights</div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">Beyond Hot Spots: Enhancing Police Effectiveness by Incorporating a Spatial Network Approach</a>
+        <div class="news-meta">ROCKWOOL Foundation / CReAM Discussion Paper &nbsp;·&nbsp; June 2025</div>
+      </div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">Mind the Gap: Education, Employment and Mobility of Second-Generation Immigrants in the UK</a>
+        <div class="news-meta">CPC Policy Briefing No. 75 &nbsp;·&nbsp; 2024</div>
+      </div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">When Reality Bites: Local Deaths and Vaccine Take-Up</a>
+        <div class="news-meta">European Economic Review &nbsp;·&nbsp; 2023</div>
+      </div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">The Chips Are Down: The Influence of Family on Children's Trust Formation</a>
+        <div class="news-meta">Journal of Population Economics &nbsp;·&nbsp; 2023</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span class="copy">© 2026 Corrado Giulietti &nbsp;·&nbsp; Office 3021/58, Highfield SO17 1BJ, Southampton</span>
+    <div class="social">
+      <a href="https://x.com/C_Giulietti" target="_blank">X / Twitter</a>
+      <a href="https://www.linkedin.com/in/corrado-giulietti-2337068a/" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
