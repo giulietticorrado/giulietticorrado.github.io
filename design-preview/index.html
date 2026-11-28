@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corrado Giulietti</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .hero {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 36px;
+      padding: 48px 0 40px;
+      border-bottom: 0.5px solid var(--rule);
+    }
+    .hero-photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 0.5px solid var(--rule);
+      flex-shrink: 0;
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+    .hero-text h1 {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 5px;
+      line-height: 1.2;
+    }
+    .hero-role {
+      font-size: 13px;
+      color: var(--ink-mid);
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+    .hero-bio {
+      font-size: 14px;
+      color: var(--ink);
+      line-height: 1.75;
+      margin-bottom: 20px;
+      max-width: 520px;
+    }
+    .hero-links { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      padding-top: 40px;
+    }
+
+    .affil-item {
+      padding: 8px 0;
+      border-bottom: 0.5px solid var(--rule);
+      font-size: 13px;
+      color: var(--ink-mid);
+      line-height: 1.5;
+    }
+    .affil-item:last-child { border-bottom: none; }
+    .affil-role { font-size: 11px; color: var(--ink-soft); display: block; margin-top: 1px; }
+
+    .news-item { padding: 10px 0; border-bottom: 0.5px solid var(--rule); }
+    .news-item:last-child { border-bottom: none; }
+    .news-title {
+      font-family: var(--serif);
+      font-size: 15px;
+      color: var(--blue);
+      line-height: 1.5;
+      margin-bottom: 3px;
+      display: block;
+      transition: color 0.15s;
+    }
+    .news-title:hover { color: #0e3260; }
+    .news-meta { font-size: 11px; color: var(--ink-soft); }
+
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; gap: 20px; padding: 32px 0 28px; }
+      .content { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    .hero { grid-template-columns: 160px 1fr; gap: 42px; padding: 64px 0 52px; }
+    .hero-photo { width: 150px; height: 168px; border-radius: 6px; }
+    .hero-text h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); letter-spacing: -.02em; }
+    .hero-role { font-size: .95rem; line-height: 1.55; }
+    .hero-bio { font-size: 1rem; max-width: 36rem; line-height: 1.75; }
+    .content { padding-top: 48px; }
+    .news-item { padding: 1.1rem 0; }
+    .news-title { font-size: 1.25rem; line-height: 1.35; }
+    .news-meta { font-size: .84rem; color: var(--ink-mid); }
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
+      .hero-photo { width: 116px; height: 130px; }
+      .content { padding-top: 36px; }
+    }
+</style>
+<link rel="stylesheet" href="../refinements.css">
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+<nav>
+  <span class="nav-name">Corrado Giulietti</span>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="research.html">Research</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="media.html">Media</a>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="hero">
+    <div class="hero-photo">
+      <img src="../photo.jpg" alt="Corrado Giulietti">
+    </div>
+    <div class="hero-text">
+      <p class="editorial-kicker">Economics · Migration · Society</p>
+      <h1>Corrado Giulietti</h1>
+      <p class="hero-role">
+        Professor of Economics &nbsp;·&nbsp; Head of School, Economic Social and Political Sciences<br>
+        University of Southampton
+      </p>
+      <p class="hero-bio">
+        I work on labour and development economics, with a focus on migration, social networks, and the long-run consequences of mobility on migrants and receiving societies.
+      </p>
+      <div class="hero-links">
+        <a class="pill accent" href="../cv-c_giulietti_nov_2026.pdf" target="_blank">CV</a>
+        <a class="pill" href="https://scholar.google.com/citations?user=LiDHhUwAAAAJ" target="_blank">Google Scholar</a>
+        <a class="pill" href="https://ideas.repec.org/e/pgi169.html" target="_blank">Ideas-RePec</a>
+        <a class="pill" href="https://www.researchgate.net/profile/Corrado-Giulietti" target="_blank">ResearchGate</a>
+        <a class="pill" href="mailto:c.giulietti@soton.ac.uk">c.giulietti@soton.ac.uk</a>
+      </div>
+      <div class="hero-social" aria-label="Social profiles">
+        <a href="https://x.com/C_Giulietti" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://www.linkedin.com/in/corrado-giulietti-2337068a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div>
+      <div class="section-label">Recent highlights</div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">Beyond Hot Spots: Enhancing Police Effectiveness by Incorporating a Spatial Network Approach</a>
+        <div class="news-meta">ROCKWOOL Foundation / CReAM Discussion Paper &nbsp;·&nbsp; June 2025</div>
+      </div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">Mind the Gap: Education, Employment and Mobility of Second-Generation Immigrants in the UK</a>
+        <div class="news-meta">CPC Policy Briefing No. 75 &nbsp;·&nbsp; 2024</div>
+      </div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">When Reality Bites: Local Deaths and Vaccine Take-Up</a>
+        <div class="news-meta">European Economic Review &nbsp;·&nbsp; 2023</div>
+      </div>
+      <div class="news-item">
+        <a class="news-title" href="research.html">The Chips Are Down: The Influence of Family on Children's Trust Formation</a>
+        <div class="news-meta">Journal of Population Economics &nbsp;·&nbsp; 2023</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span class="copy">© 2026 Corrado Giulietti</span>
+    <div class="social">
+      <a href="https://x.com/C_Giulietti" target="_blank">X / Twitter</a>
+      <a href="https://www.linkedin.com/in/corrado-giulietti-2337068a/" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
