@@ -81,7 +81,23 @@
       .hero { grid-template-columns: 1fr; gap: 20px; padding: 32px 0 28px; }
       .content { grid-template-columns: 1fr; gap: 32px; }
     }
-  </style>
+
+    .hero { grid-template-columns: 160px 1fr; gap: 42px; padding: 64px 0 52px; }
+    .hero-photo { width: 150px; height: 168px; border-radius: 6px; }
+    .hero-text h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); letter-spacing: -.02em; }
+    .hero-role { font-size: .95rem; line-height: 1.55; }
+    .hero-bio { font-size: 1rem; max-width: 36rem; line-height: 1.75; }
+    .content { padding-top: 48px; }
+    .news-item { padding: 1.1rem 0; }
+    .news-title { font-size: 1.25rem; line-height: 1.35; }
+    .news-meta { font-size: .84rem; color: var(--ink-mid); }
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
+      .hero-photo { width: 116px; height: 130px; }
+      .content { padding-top: 36px; }
+    }
+</style>
+<link rel="stylesheet" href="refinements.css">
 </head>
 <body>
 
